@@ -36,7 +36,7 @@ Replace these with your own values:
 | `CARD` | ALSA card name of the audio output | Step 2.1 |
 | `PHONE_MAC` | Bluetooth address of the phone | Shown in `bluetoothctl` during pairing (Part 4) |
  
-Tip: give both boards a fixed IP in the router (FritzBox: Heimnetz → Netzwerk → device → "Diesem Netzwerkgerät immer die gleiche IPv4-Adresse zuweisen").
+Tip: give both boards a fixed IP in the router.
  
 ---
  
